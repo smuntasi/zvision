@@ -1,0 +1,10 @@
+mediapipe==0.10.9
+opencv-python==5.0.0.93
+numpy==2.4.6
+ultralytics==8.4.128
+clip @ git+https://github.com/ultralytics/CLIP.git@68dce32140994dfcb645a1320c4ebdc034fc19fd
+ftfy==6.3.1
+regex==2026.7.19
+tqdm==4.70.0
+anthropic==1.0.0
+python-dotenv==1.2.3

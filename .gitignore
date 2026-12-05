@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+out/
+*.jsonl
+.env
+graphify-out/
+
+# Model weights: downloaded automatically by Ultralytics on first run
+*.pt
+weights/
+
+# Local tooling
+.claude/
+CLAUDE.md
+.DS_Store
